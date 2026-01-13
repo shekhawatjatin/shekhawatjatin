@@ -44,10 +44,8 @@
   <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
 </div>
 
-###
+<!-- Snake Game Repo View -->
 
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/shekhawatjatin/shekhawatjatin/output/snake.svg" alt="Snake animation" />
-
-###
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
